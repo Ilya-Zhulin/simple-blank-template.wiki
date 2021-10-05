@@ -1,6 +1,26 @@
 ![Logo SB Template](https://github.com/Ilya-Zhulin/simple-blank-template/blob/master/template_thumbnail.png)
 
 Спасибо, что используете **Simple Blank Template** - простой и гибкий шаблон для Joomla на фреймворке Uikit 3. SB Template имеет в основе стандартные функции Joomla и не должен представлять особых проблем в использовании, если Вы знакомы с шаблонами Joomla.
+## Состав шаблона
+--simple_blank   
+---css  
+---fonts  
+---html  
+---images  
+---includes  
+---js  
+---language  
+---less  
+---themes  
+---vendor  
+---component.php  
+---error.php  
+---index.php  
+---offline.php  
+---template_preview.png  
+---template_thumbnail.png  
+---template_details.xml
+Вся работа с шаблоном должна осуществляться в каталоге `/themes/ваша_тема`, созданного в настройках шаблона с помощью механизма создания тем. Ваша работа во всех остальных каталогах может перезаписаться при обновлении шаблона. 
 ## Позиции шаблона
 ![Просмотр основных позиций шаблона](https://github.com/Ilya-Zhulin/simple-blank-template/blob/master/template_preview.png)
 
